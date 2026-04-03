@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cleanova Design System Preview</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Design System CSS -->
+    <link rel="stylesheet" href="css/design-system.css">
+    
+    <style>
+        .preview-section {
+            padding: 4rem 0;
+            border-bottom: 2px solid var(--neutral-200);
+        }
+        .preview-section:last-child {
+            border-bottom: none;
+        }
+        .color-swatch {
+            width: 100%;
+            height: 80px;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--font-size-sm);
+            margin-bottom: var(--space-2);
+        }
+        .component-demo {
+            padding: var(--space-6);
+            background: var(--neutral-50);
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--space-4);
+        }
+    </style>
+</head>
+<body>
+    <div class="container py-5">
+        <!-- Header -->
+        <div class="text-center mb-5">
+            <div class="d-inline-flex align-items-center justify-content-center mb-4" style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--primary-800), var(--primary-600)); border-radius: var(--radius-xl); color: white; font-size: 2.5rem; font-weight: 900;">
+                C
+            </div>
+            <h1 class="text-display-2 mb-3">Cleanova Design System</h1>
+            <p class="text-body-lg text-muted">A comprehensive, unified UI/UX framework</p>
+        </div>
+
+        <!-- Color Palette -->
+        <section class="preview-section">
+            <h2 class="text-heading-1 mb-4">Color Palette</h2>
+            
+            <h3 class="text-heading-3 mb-3">Primary Colors</h3>
+            <div class="row g-3 mb-5">
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="color-swatch" style="background: var(--primary-900);">900</div>
+                    <small class="text-muted">#0a1829</small>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="color-swatch" style="background: var(--primary-800);">800</div>
+                    <small class="text-muted">#0f2854</small>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="color-swatch" style="background: var(--primary-700);">700</div>
+                    <small class="text-muted">#1c4d8d</small>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="color-swatch" style="background: var(--primary-500);">500</div>
+                    <small class="text-muted">#4988c4</small>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="color-swatch" style="background: var(--primary-200); color: var(--primary-900);">200</div>
+                    <small class="text-muted">#bde8f5</small>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="color-swatch" style="background: var(--primary-50); color: var(--primary-900);">50</div>
+                    <small class="text-muted">#f3fbff</small>
+                </div>
+            </div>
+
+            <h3 class="text-heading-3 mb-3">Semantic Colors</h3>
+            <div class="row g-3">
+                <div class="col-6 col-md-3">
+                    <div class="color-swatch" style="background: var(--success-600);">Success</div>
+                    <small class="text-muted">#16a34a</small>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="color-swatch" style="background: var(--warning-600);">Warning</div>
+                    <small class="text-muted">#d97706</small>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="color-swatch" style="background: var(--danger-600);">Danger</div>
+                    <small class="text-muted">#dc2626</small>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="color-swatch" style="background: var(--info-600);">Info</div>
+                    <small class="text-muted">#0284c7</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Typography -->
+        <section class="preview-section">
+            <h2 class="text-heading-1 mb-4">Typography</h2>
+            
+            <div class="component-demo">
+                <h1 class="text-display-1 mb-3">Display 1 - The quick brown fox</h1>
+                <h2 class="text-display-2 mb-3">Display 2 - The quick brown fox</h2>
+                <h3 class="text-display-3 mb-3">Display 3 - The quick brown fox</h3>
+                <h1 class="text-heading-1 mb-3">Heading 1 - The quick brown fox</h1>
+                <h2 class="text-heading-2 mb-3">Heading 2 - The quick brown fox</h2>
+                <h3 class="text-heading-3 mb-3">Heading 3 - The quick brown fox</h3>
+                <p class="text-body-lg mb-3">Body Large - The quick brown fox jumps over the lazy dog</p>
+                <p class="text-body mb-3">Body Regular - The quick brown fox jumps over the lazy dog</p>
+                <p class="text-body-sm mb-3">Body Small - The quick brown fox jumps over the lazy dog</p>
+                <p class="text-caption mb-0">Caption - The quick brown fox jumps over the lazy dog</p>
+            </div>
+        </section>
+
+        <!-- Buttons -->
+        <section class="preview-section">
+            <h2 class="text-heading-1 mb-4">Buttons</h2>
+            
+            <h3 class="text-heading-3 mb-3">Variants</h3>
+            <div class="component-demo">
+                <div class="d-flex flex-wrap gap-3 mb-4">
+                    <button class="btn btn-primary btn-md">Primary</button>
+                    <button class="btn btn-secondary btn-md">Secondary</button>
+                    <button class="btn btn-outline btn-md">Outline</button>
+                    <button class="btn btn-ghost btn-md">Ghost</button>
+                    <button class="btn btn-success btn-md">Success</button>
+                    <button class="btn btn-danger btn-md">Danger</button>
+                    <button class="btn btn-warning btn-md">Warning</button>
+                </div>
+            </div>
+
+            <h3 class="text-heading-3 mb-3">Sizes</h3>
+            <div class="component-demo">
+                <div class="d-flex flex-wrap align-items-center gap-3">
+                    <button class="btn btn-primary btn-xs">Extra Small</button>
+                    <button class="btn btn-primary btn-sm">Small</button>
+                    <button class="btn btn-primary btn-md">Medium</button>
+                    <button class="btn btn-primary btn-lg">Large</button>
+                </div>
+            </div>
+
+            <h3 class="text-heading-3 mb-3">With Icons</h3>
+            <div class="component-demo">
+                <div class="d-flex flex-wrap gap-3">
+                    <button class="btn btn-primary btn-md">
+                        <i class="bi bi-plus-lg"></i>
+                        Add New
+                    </button>
+                    <button class="btn btn-outline btn-md">
+                        <i class="bi bi-download"></i>
+                        Download
+                    </button>
+                    <button class="btn btn-success btn-md">
+                        <i class="bi bi-check-lg"></i>
+                        Confirm
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cards -->
+        <section class="preview-section">
+            <h2 class="text-heading-1 mb-4">Cards</h2>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-hover">
+                        <div class="card-header">
+                            <h3 class="text-heading-3 mb-0">Card with Header</h3>
+                        </div>
+                        <div class="card-body">
+                            <p class="text-body mb-0">This is a card with a header and hover effect. Try hovering over it!</p>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn btn-primary btn-sm">Action</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-elevated">
+                        <div class="card-body">
+                            <h3 class="text-heading-3 mb-3">Elevated Card</h3>
+                            <p class="text-body mb-4">This card has a stronger shadow for more emphasis.</p>
+                            <button class="btn btn-outline btn-sm">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card card-gradient">
+                        <div class="card-body">
+                            <h3 class="text-heading-3 mb-3">Gradient Card</h3>
+                            <p class="mb-4">This card has a gradient background with white text.</p>
+                            <button class="btn btn-secondary btn-sm">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Forms -->
+        <section class="preview-section">
+            <h2 class="text-heading-1 mb-4">Form Elements</h2>
+            
+            <div class="component-demo">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label class="form-label">Text Input</label>
+                            <input type="text" class="form-control" placeholder="Enter text">
+                            <span class="form-help">This is help text</span>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label class="form-label">Email Input</label>
+                            <input type="email" class="form-control" placeholder="you@example.com">
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label class="form-label">Select Dropdown</label>
+                            <select class="form-select">
+                                <option>Option 1</option>
+                                <option>Option 2</option>
+                                <option>Option 3</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <label class="form-label">Input with Error</label>
+                            <input type="text" class="form-control" value="Invalid input" style="border-color: var(--danger-500);">
+                            <span class="form-error">
+                                <i class="bi bi-exclamation-circle"></i>
+                                This field is required
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="form-group">
+                            <label class="form-label">Textarea</label>
+                            <textarea class="form-textarea" rows="3" placeholder="Enter your message"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Badges -->
+        <section class="preview-section">
+            <h2 class="text-heading-1 mb-4">Badges</h2>
+            
+            <div class="component-demo">
+                <div class="d-flex flex-wrap gap-3">
+                    <span class="badge badge-primary">Primary</span>
+                    <span class="badge badge-success">Success</span>
+                    <span class="badge badge-warning">Warning</span>
+                    <span class="badge badge-danger">Danger</span>
+                    <span class="badge badge-info">Info</span>
+                    <span class="badge badge-neutral">Neutral</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Avatars -->
+        <section class="preview-section">
+            <h2 class="text-heading-1 mb-4">Avatars</h2>
+            
+            <div class="component-demo">
+                <div class="d-flex flex-wrap align-items-center gap-4">
+                    <div class="avatar avatar-xs">XS</div>
+                    <div class="avatar avatar-sm">SM</div>
+                    <div class="avatar avatar-md">MD</div>
+                    <div class="avatar avatar-lg">LG</div>
+                    <div class="avatar avatar-xl">XL</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Utility Classes -->
+        <section class="preview-section">
+            <h2 class="text-heading-1 mb-4">Utility Classes</h2>
+            
+            <h3 class="text-heading-3 mb-3">Text Colors</h3>
+            <div class="component-demo mb-4">
+                <p class="text-primary">Primary text color</p>
+                <p class="text-secondary">Secondary text color</p>
+                <p class="text-muted">Muted text color</p>
+                <p class="text-success">Success text color</p>
+                <p class="text-warning">Warning text color</p>
+                <p class="text-danger mb-0">Danger text color</p>
+            </div>
+
+            <h3 class="text-heading-3 mb-3">Shadows</h3>
+            <div class="component-demo">
+                <div class="row g-4">
+                    <div class="col-6 col-md-4">
+                        <div class="p-4 bg-white rounded-lg shadow-sm">Shadow SM</div>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="p-4 bg-white rounded-lg shadow">Shadow Base</div>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="p-4 bg-white rounded-lg shadow-md">Shadow MD</div>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="p-4 bg-white rounded-lg shadow-lg">Shadow LG</div>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="p-4 bg-white rounded-lg shadow-xl">Shadow XL</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <div class="text-center mt-5 pt-5 border-top">
+            <p class="text-muted mb-2">Cleanova Design System v1.0.0</p>
+            <p class="text-caption text-muted">Created with ❤️ for modern web applications</p>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
